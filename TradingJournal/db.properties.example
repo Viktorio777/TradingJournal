@@ -1,0 +1,1 @@
+url=jdbc:sqlserver://localhost:1433;databaseName=tradingjournal;encrypt=true;trustServerCertificate=true;user=sa;password=YOUR_PASSWORD
